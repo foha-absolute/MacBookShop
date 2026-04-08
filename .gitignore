@@ -1,0 +1,11 @@
+venv/
+.pylintrc
+__pycache__/
+
+.vscode/
+.idea/
+.DS_Store
+.env
+
+db.sqlite3
+media/
